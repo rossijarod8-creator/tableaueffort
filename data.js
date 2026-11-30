@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "28/11/2026 11:56",
+ "maj": "30/11/2026 18:32",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -230,6 +230,17 @@ window.DATA = {
    "sport": 0,
    "depense": 2250,
    "deficit": -550,
+   "cible": 2100
+  },
+  {
+   "date": "2026-11-30",
+   "type": "Normal",
+   "mange": 825,
+   "prot": 28.2,
+   "base": 2250,
+   "sport": 0,
+   "depense": 2250,
+   "deficit": 1425,
    "cible": 2100
   }
  ],
@@ -2225,6 +2236,29 @@ window.DATA = {
     "qte": "100 g",
     "kcal": 60,
     "prot": 11
+   }
+  ],
+  "2026-11-30": [
+   {
+    "repas": "Midi",
+    "aliment": "Liégeois",
+    "qte": "100 g",
+    "kcal": 115,
+    "prot": 3.2
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Salade italienne (boulangerie)",
+    "qte": "1",
+    "kcal": 380,
+    "prot": 13
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Tarte saumon épinards",
+    "qte": "1 part",
+    "kcal": 330,
+    "prot": 12
    }
   ]
  },
