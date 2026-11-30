@@ -235,12 +235,12 @@ window.DATA = {
   {
    "date": "2026-11-30",
    "type": "Normal",
-   "mange": 1515,
-   "prot": 91.8,
+   "mange": 1575,
+   "prot": 102.8,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 735,
+   "deficit": 675,
    "cible": 2100
   }
  ],
@@ -2294,6 +2294,13 @@ window.DATA = {
     "qte": "20 g",
     "kcal": 107,
     "prot": 1.3
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Skyr nature",
+    "qte": "100 g",
+    "kcal": 60,
+    "prot": 11
    }
   ]
  },
