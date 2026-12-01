@@ -246,12 +246,12 @@ window.DATA = {
   {
    "date": "2026-12-01",
    "type": "Normal",
-   "mange": 60,
-   "prot": 11,
+   "mange": 960,
+   "prot": 55,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 2190,
+   "deficit": 1290,
    "cible": 2100
   }
  ],
@@ -2321,6 +2321,20 @@ window.DATA = {
     "qte": "100 g",
     "kcal": 60,
     "prot": 11
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Plat du jour : poulet en sauce et pommes de terre (boulangerie)",
+    "qte": "1 barquette",
+    "kcal": 500,
+    "prot": 30
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Quiche au fromage (boulangerie)",
+    "qte": "1 part",
+    "kcal": 400,
+    "prot": 14
    }
   ]
  },
