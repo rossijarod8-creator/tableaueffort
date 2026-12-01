@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "01/12/2026 18:44",
+ "maj": "01/12/2026 21:44",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -246,12 +246,12 @@ window.DATA = {
   {
    "date": "2026-12-01",
    "type": "Normal",
-   "mange": 1375,
-   "prot": 65,
+   "mange": 1999,
+   "prot": 121.8,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 875,
+   "deficit": 251,
    "cible": 2100
   }
  ],
@@ -2349,6 +2349,27 @@ window.DATA = {
     "qte": "1 verre (12 cl)",
     "kcal": 85,
     "prot": 0
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Poulet (cru)",
+    "qte": "200 g",
+    "kcal": 227,
+    "prot": 43.6
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Velouté de champignons Maggi",
+    "qte": "200 ml",
+    "kcal": 82,
+    "prot": 2.4
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Pâtes (crues)",
+    "qte": "90 g",
+    "kcal": 315,
+    "prot": 10.8
    }
   ]
  },
