@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "01/12/2026 17:17",
+ "maj": "01/12/2026 18:44",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -246,12 +246,12 @@ window.DATA = {
   {
    "date": "2026-12-01",
    "type": "Normal",
-   "mange": 960,
-   "prot": 55,
+   "mange": 1290,
+   "prot": 65,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 1290,
+   "deficit": 960,
    "cible": 2100
   }
  ],
@@ -2335,6 +2335,13 @@ window.DATA = {
     "qte": "1 part",
     "kcal": 400,
     "prot": 14
+   },
+   {
+    "repas": "Collation",
+    "aliment": "Feuilleté jambon blanc et cream cheese (bar)",
+    "qte": "1",
+    "kcal": 330,
+    "prot": 10
    }
   ]
  },
