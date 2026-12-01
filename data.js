@@ -246,12 +246,12 @@ window.DATA = {
   {
    "date": "2026-12-01",
    "type": "Normal",
-   "mange": 1290,
+   "mange": 1375,
    "prot": 65,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 960,
+   "deficit": 875,
    "cible": 2100
   }
  ],
@@ -2342,6 +2342,13 @@ window.DATA = {
     "qte": "1",
     "kcal": 330,
     "prot": 10
+   },
+   {
+    "repas": "Collation",
+    "aliment": "Vin rouge (bar)",
+    "qte": "1 verre (12 cl)",
+    "kcal": 85,
+    "prot": 0
    }
   ]
  },
