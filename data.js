@@ -257,12 +257,12 @@ window.DATA = {
   {
    "date": "2026-12-02",
    "type": "Normal",
-   "mange": 1771,
-   "prot": 178.9,
+   "mange": 1821,
+   "prot": 179.5,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 479,
+   "deficit": 429,
    "cible": 2100
   }
  ],
@@ -2425,6 +2425,13 @@ window.DATA = {
     "qte": "100 g",
     "kcal": 60,
     "prot": 11
+   },
+   {
+    "repas": "Collation",
+    "aliment": "Chocolat du calendrier de l'avent (petit bonhomme)",
+    "qte": "1",
+    "kcal": 50,
+    "prot": 0.6
    },
    {
     "repas": "Soir",
