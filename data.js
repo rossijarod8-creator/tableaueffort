@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "02/12/2026 20:01",
+ "maj": "02/12/2026 20:03",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -257,12 +257,12 @@ window.DATA = {
   {
    "date": "2026-12-02",
    "type": "Normal",
-   "mange": 1767,
-   "prot": 176,
+   "mange": 1771,
+   "prot": 178.9,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 483,
+   "deficit": 479,
    "cible": 2100
   }
  ],
@@ -2443,9 +2443,9 @@ window.DATA = {
    {
     "repas": "Soir",
     "aliment": "Noix de Saint-Jacques",
-    "qte": "200 g",
-    "kcal": 106,
-    "prot": 22
+    "qte": "230 g (200 g + 30 g ajoutés)",
+    "kcal": 122,
+    "prot": 25.3
    },
    {
     "repas": "Soir",
@@ -2460,13 +2460,6 @@ window.DATA = {
     "qte": "100 g",
     "kcal": 60,
     "prot": 11
-   },
-   {
-    "repas": "Soir",
-    "aliment": "Velouté de champignons (ajout)",
-    "qte": "30 g",
-    "kcal": 12,
-    "prot": 0.4
    }
   ]
  },
