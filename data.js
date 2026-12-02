@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "02/12/2026 22:47",
+ "maj": "02/12/2026 22:56",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -257,12 +257,12 @@ window.DATA = {
   {
    "date": "2026-12-02",
    "type": "Normal",
-   "mange": 1854,
-   "prot": 155.8,
+   "mange": 2025,
+   "prot": 165.3,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 396,
+   "deficit": 225,
    "cible": 2100
   }
  ],
@@ -2432,6 +2432,20 @@ window.DATA = {
     "qte": "1",
     "kcal": 50,
     "prot": 0.6
+   },
+   {
+    "repas": "Collation",
+    "aliment": "Chocolat chaud saveur tonka (poudre)",
+    "qte": "2 c. à c. bombées (≈ 13 g)",
+    "kcal": 53,
+    "prot": 1.2
+   },
+   {
+    "repas": "Collation",
+    "aliment": "Lait demi-écrémé UHT",
+    "qte": "250 ml",
+    "kcal": 118,
+    "prot": 8.3
    },
    {
     "repas": "Soir",
