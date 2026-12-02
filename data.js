@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "01/12/2026 21:44",
+ "maj": "02/12/2026 15:24",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -252,6 +252,17 @@ window.DATA = {
    "sport": 0,
    "depense": 2250,
    "deficit": 251,
+   "cible": 2100
+  },
+  {
+   "date": "2026-12-02",
+   "type": "Normal",
+   "mange": 952,
+   "prot": 88.5,
+   "base": 2250,
+   "sport": 0,
+   "depense": 2250,
+   "deficit": 1298,
    "cible": 2100
   }
  ],
@@ -2370,6 +2381,50 @@ window.DATA = {
     "qte": "90 g",
     "kcal": 315,
     "prot": 10.8
+   }
+  ],
+  "2026-12-02": [
+   {
+    "repas": "Matin",
+    "aliment": "Œuf dur",
+    "qte": "1",
+    "kcal": 78,
+    "prot": 6.5
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Velouté de champignons Maggi",
+    "qte": "200 ml",
+    "kcal": 82,
+    "prot": 2.4
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Pâtes (crues)",
+    "qte": "100 g",
+    "kcal": 350,
+    "prot": 12
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Poulet (cru)",
+    "qte": "200 g",
+    "kcal": 227,
+    "prot": 43.6
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Œufs durs",
+    "qte": "2",
+    "kcal": 155,
+    "prot": 13
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Skyr nature (dessert)",
+    "qte": "100 g",
+    "kcal": 60,
+    "prot": 11
    }
   ]
  },
