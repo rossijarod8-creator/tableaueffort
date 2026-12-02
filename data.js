@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "02/12/2026 20:03",
+ "maj": "02/12/2026 22:42",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -257,12 +257,12 @@ window.DATA = {
   {
    "date": "2026-12-02",
    "type": "Normal",
-   "mange": 1821,
-   "prot": 179.5,
+   "mange": 1761,
+   "prot": 153.3,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 429,
+   "deficit": 489,
    "cible": 2100
   }
  ],
@@ -2442,17 +2442,10 @@ window.DATA = {
    },
    {
     "repas": "Soir",
-    "aliment": "Poireaux",
-    "qte": "200 g",
-    "kcal": 60,
-    "prot": 3
-   },
-   {
-    "repas": "Soir",
-    "aliment": "Noix de Saint-Jacques",
-    "qte": "230 g (200 g + 30 g ajoutés)",
+    "aliment": "Soupe Liebig Délice de poireaux & noix de St Jacques",
+    "qte": "230 ml (200 + 30 ajoutés)",
     "kcal": 122,
-    "prot": 25.3
+    "prot": 2.1
    },
    {
     "repas": "Soir",
