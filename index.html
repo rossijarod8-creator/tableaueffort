@@ -206,7 +206,8 @@ footer{margin-top:26px;color:var(--muted);font-size:12px;text-align:center}
 
     <div class="grid g-mid">
       <section class="panel">
-        <h2><span class="bar"></span>Calories mangées et dépensées<small>par jour</small></h2>
+        <h2><span class="bar"></span>Calories mangées et dépensées<small>7 jours</small></h2>
+        <div style="margin-bottom:10px"><select id="wkSel" style="width:100%" aria-label="Choisir la semaine"></select></div>
         <div class="legend">
           <span><i style="background:var(--accent)"></i>Mangé</span>
           <span><i class="line" style="background:var(--z2)"></i>Dépense totale</span>
@@ -369,39 +370,64 @@ document.getElementById('chips').innerHTML = `
     <span class="num">${x.v} <small>${x.u}</small></span><div class="sub">${x.s}</div></div>`).join('');
 })();
 
-/* Graphique */
+/* Graphique : 7 jours + historique par semaine */
+const iso = d => d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const addD = (s,n) => { const d = dt(s); d.setDate(d.getDate()+n); return iso(d); };
+const dm = s => { const d = dt(s); return d.getDate()+'/'+(d.getMonth()+1); };
+const byDate = {}; jours.forEach(j=>{ byDate[j.date] = j; });
+const firstDate = jours[0].date, lastDate = jours[jours.length-1].date;
+const wins = [];
+for(let end = lastDate; end >= firstDate; end = addD(end,-7)){
+  let start = addD(end,-6); if(start < firstDate) start = firstDate;
+  const list = []; for(let d = start; d <= end; d = addD(d,1)) list.push(byDate[d] || {date:d, vide:true});
+  wins.push({start, end, list});
+}
+let wk = 0;
+(function(){
+  const sel = document.getElementById('wkSel');
+  sel.innerHTML = wins.map((w,n)=>`<option value="${n}">${n===0?'7 derniers jours · ':''}${dm(w.start)} – ${dm(w.end)}</option>`).join('');
+  sel.addEventListener('change', e=>{ wk = +e.target.value; drawChart(); });
+})();
 function drawChart(){
   const el = document.getElementById('chart'), tip = document.getElementById('tip');
   el.querySelector('svg')?.remove();
+  const J = wins[wk].list, N = J.length;
   const W = el.clientWidth, H = el.clientHeight, m = {t:12,r:10,b:34,l:44};
   const iw = W-m.l-m.r, ih = H-m.t-m.b;
-  const max = Math.ceil(Math.max(...jours.map(j=>Math.max(j.mange,j.depense,j.cible)))/500)*500;
+  const full = J.filter(j=>!j.vide);
+  const max = Math.max(500, Math.ceil(Math.max(...full.map(j=>Math.max(j.mange,j.depense,j.cible)))/500)*500);
   const y = v => m.t + ih - v/max*ih;
-  const bw = iw/jours.length, barW = Math.min(34, bw*.5);
+  const bw = iw/N, barW = Math.min(40, bw*.5);
   const x = i => m.l + bw*i + bw/2;
-  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Calories mangées et dépensées par jour">`;
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Calories mangées et dépensées, 7 jours">`;
   for(let v=0; v<=max; v+=500){
     s += `<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="#26324a" stroke-width="1" ${v? 'stroke-dasharray="2 4"':''}/>`;
     s += `<text x="${m.l-8}" y="${y(v)+4}" fill="#6c7890" font-size="11" text-anchor="end">${fr(v)}</text>`;
   }
-  jours.forEach((j,i)=>{
-    const h = ih - (y(j.mange)-m.t), partial = enCours && i===jours.length-1;
-    const top = y(j.mange), r = Math.min(4, h);
-    s += `<path d="M${x(i)-barW/2},${m.t+ih} V${top+r} q0,-${r} ${r},-${r} H${x(i)+barW/2-r} q${r},0 ${r},${r} V${m.t+ih} Z" fill="var(--accent)" ${partial?'fill-opacity=".45"':''}/>`;
-    s += `<line x1="${x(i)-barW/2-6}" x2="${x(i)+barW/2+6}" y1="${y(j.cible)}" y2="${y(j.cible)}" stroke="#a7b3c8" stroke-width="2" stroke-dasharray="4 3"/>`;
+  let seg = [], segs = [];
+  J.forEach((j,i)=>{
     const d = dt(j.date);
     s += `<text x="${x(i)}" y="${H-14}" fill="#a7b3c8" font-size="11" text-anchor="middle">${JOURS[d.getDay()]}</text>`;
     s += `<text x="${x(i)}" y="${H-1}" fill="#6c7890" font-size="11" text-anchor="middle">${d.getDate()}/${d.getMonth()+1}</text>`;
+    if(j.vide){
+      s += `<text x="${x(i)}" y="${y(0)-8}" fill="#6c7890" font-size="12" text-anchor="middle">—</text>`;
+      if(seg.length) segs.push(seg); seg = []; return;
+    }
+    const h = ih - (y(j.mange)-m.t), partial = enCours && j===jours[jours.length-1];
+    const top = y(j.mange), r = Math.min(4, h);
+    s += `<path d="M${x(i)-barW/2},${m.t+ih} V${top+r} q0,-${r} ${r},-${r} H${x(i)+barW/2-r} q${r},0 ${r},${r} V${m.t+ih} Z" fill="var(--accent)" ${partial?'fill-opacity=".45"':''}/>`;
+    s += `<line x1="${x(i)-barW/2-6}" x2="${x(i)+barW/2+6}" y1="${y(j.cible)}" y2="${y(j.cible)}" stroke="#a7b3c8" stroke-width="2" stroke-dasharray="4 3"/>`;
+    seg.push(`${x(i)},${y(j.depense)}`);
   });
-  const pts = jours.map((j,i)=>`${x(i)},${y(j.depense)}`).join(' ');
-  s += `<polyline points="${pts}" fill="none" stroke="var(--z2)" stroke-width="2" stroke-linejoin="round"/>`;
-  jours.forEach((j,i)=>{ s += `<circle cx="${x(i)}" cy="${y(j.depense)}" r="4.5" fill="var(--z2)" stroke="#151d2c" stroke-width="2"/>`; });
-  jours.forEach((j,i)=>{ s += `<rect class="hit" data-i="${i}" x="${m.l+bw*i}" y="${m.t}" width="${bw}" height="${ih}" fill="transparent"/>`; });
+  if(seg.length) segs.push(seg);
+  segs.forEach(sg=>{ if(sg.length>1) s += `<polyline points="${sg.join(' ')}" fill="none" stroke="var(--z2)" stroke-width="2" stroke-linejoin="round"/>`; });
+  J.forEach((j,i)=>{ if(!j.vide) s += `<circle cx="${x(i)}" cy="${y(j.depense)}" r="4.5" fill="var(--z2)" stroke="#151d2c" stroke-width="2"/>`; });
+  J.forEach((j,i)=>{ if(!j.vide) s += `<rect class="hit" data-i="${i}" x="${m.l+bw*i}" y="${m.t}" width="${bw}" height="${ih}" fill="transparent"/>`; });
   s += `</svg>`;
   el.insertAdjacentHTML('afterbegin', s);
   el.querySelectorAll('.hit').forEach(r=>{
     r.addEventListener('mousemove', e=>{
-      const j = jours[+r.dataset.i], partial = enCours && +r.dataset.i===jours.length-1;
+      const j = J[+r.dataset.i], partial = enCours && j===jours[jours.length-1];
       tip.innerHTML = `<div class="d">${dLong(j.date)} · ${j.type}</div>
         <div class="r"><span>Mangé</span><b>${fr(j.mange)} kcal</b></div>
         <div class="r"><span>Dépense totale</span><b>${fr(j.depense)} kcal</b></div>
