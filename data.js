@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "03/12/2026 20:07",
+ "maj": "03/12/2026 20:08",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -268,12 +268,12 @@ window.DATA = {
   {
    "date": "2026-12-03",
    "type": "Normal",
-   "mange": 1778,
-   "prot": 55,
+   "mange": 2578,
+   "prot": 85,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 472,
+   "deficit": -328,
    "cible": 2100
   }
  ],
@@ -2502,6 +2502,13 @@ window.DATA = {
    }
   ],
   "2026-12-03": [
+   {
+    "repas": "Midi",
+    "aliment": "Repas du midi (non détaillé)",
+    "qte": "—",
+    "kcal": 800,
+    "prot": 30
+   },
    {
     "repas": "Soir",
     "aliment": "Sandwich lard-brie (menu « Didier des champs »)",
