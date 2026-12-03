@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "02/12/2026 22:56",
+ "maj": "03/12/2026 20:05",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -263,6 +263,17 @@ window.DATA = {
    "sport": 0,
    "depense": 2250,
    "deficit": 225,
+   "cible": 2100
+  },
+  {
+   "date": "2026-12-03",
+   "type": "Normal",
+   "mange": 750,
+   "prot": 18,
+   "base": 2250,
+   "sport": 0,
+   "depense": 2250,
+   "deficit": 1500,
    "cible": 2100
   }
  ],
@@ -2488,6 +2499,22 @@ window.DATA = {
     "qte": "100 g",
     "kcal": 60,
     "prot": 11
+   }
+  ],
+  "2026-12-03": [
+   {
+    "repas": "Soir",
+    "aliment": "Sandwich végétarien (menu « Didier des champs »)",
+    "qte": "1",
+    "kcal": 500,
+    "prot": 15
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Onion rings (menu « Didier des champs »)",
+    "qte": "6 pièces",
+    "kcal": 250,
+    "prot": 3
    }
   ]
  },
