@@ -268,12 +268,12 @@ window.DATA = {
   {
    "date": "2026-12-03",
    "type": "Normal",
-   "mange": 1350,
-   "prot": 42,
+   "mange": 1778,
+   "prot": 55,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 900,
+   "deficit": 472,
    "cible": 2100
   }
  ],
@@ -2506,15 +2506,15 @@ window.DATA = {
     "repas": "Soir",
     "aliment": "Sandwich lard-brie (menu « Didier des champs »)",
     "qte": "1",
-    "kcal": 600,
-    "prot": 24
+    "kcal": 800,
+    "prot": 30
    },
    {
     "repas": "Soir",
     "aliment": "Sandwich végétarien (en plus du menu)",
     "qte": "1",
-    "kcal": 500,
-    "prot": 15
+    "kcal": 728,
+    "prot": 22
    },
    {
     "repas": "Soir",
