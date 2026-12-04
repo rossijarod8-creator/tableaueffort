@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "04/12/2026 19:04",
+ "maj": "04/12/2026 19:10",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -279,12 +279,12 @@ window.DATA = {
   {
    "date": "2026-12-04",
    "type": "Normal",
-   "mange": 1185,
-   "prot": 46.5,
+   "mange": 1941,
+   "prot": 110.5,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 1065,
+   "deficit": 309,
    "cible": 2100
   }
  ],
@@ -2570,6 +2570,34 @@ window.DATA = {
     "qte": "1",
     "kcal": 95,
     "prot": 0
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Soupe (41 kcal / 100 g)",
+    "qte": "270 g",
+    "kcal": 111,
+    "prot": 3.2
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Poulet (cru)",
+    "qte": "220 g",
+    "kcal": 250,
+    "prot": 48
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Pâtes (crues)",
+    "qte": "100 g",
+    "kcal": 350,
+    "prot": 12
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Fromage fouetté",
+    "qte": "15 g",
+    "kcal": 45,
+    "prot": 0.8
    }
   ]
  },
