@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "03/12/2026 20:08",
+ "maj": "04/12/2026 19:02",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -274,6 +274,17 @@ window.DATA = {
    "sport": 0,
    "depense": 2250,
    "deficit": -328,
+   "cible": 2100
+  },
+  {
+   "date": "2026-12-04",
+   "type": "Normal",
+   "mange": 1090,
+   "prot": 46.5,
+   "base": 2250,
+   "sport": 0,
+   "depense": 2250,
+   "deficit": 1160,
    "cible": 2100
   }
  ],
@@ -2529,6 +2540,29 @@ window.DATA = {
     "qte": "6 pièces",
     "kcal": 250,
     "prot": 3
+   }
+  ],
+  "2026-12-04": [
+   {
+    "repas": "Midi",
+    "aliment": "Plat du jour : riz et veau (boulangerie)",
+    "qte": "1 barquette",
+    "kcal": 550,
+    "prot": 30
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Quiche saumon-épinards (boulangerie)",
+    "qte": "1 part",
+    "kcal": 400,
+    "prot": 15
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Bière",
+    "qte": "33 cl",
+    "kcal": 140,
+    "prot": 1.5
    }
   ]
  },
