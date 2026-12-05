@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "05/12/2026 13:38",
+ "maj": "05/12/2026 14:39",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -289,14 +289,14 @@ window.DATA = {
   },
   {
    "date": "2026-12-05",
-   "type": "Normal",
+   "type": "Actif",
    "mange": 704,
    "prot": 53.3,
    "base": 2250,
-   "sport": 0,
-   "depense": 2250,
-   "deficit": 1546,
-   "cible": 2100
+   "sport": 330,
+   "depense": 2580,
+   "deficit": 1876,
+   "cible": 2350
   }
  ],
  "repas": {
@@ -2790,6 +2790,20 @@ window.DATA = {
    "denivele": 310,
    "kcal": 450,
    "note": "Saint-Amarin (Haut-Rhin) · dépense estimée, Strava n'affichait pas les kcal",
+   "records": []
+  },
+  {
+   "date": "2026-12-05",
+   "titre": "Bikes-France EF-01-102026_5 (reprise)",
+   "type": "endurance",
+   "km": 18.85,
+   "duree": "0:38:32",
+   "watts": 150,
+   "vitesse": 29.4,
+   "denivele": 69,
+   "kcal": 330,
+   "zone": 2,
+   "note": "R.G.V. in France · reprise après un rhume, arrêtée à 38 min sur 60 (respiration et jambes difficiles)",
    "records": []
   }
  ],
