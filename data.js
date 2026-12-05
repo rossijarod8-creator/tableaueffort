@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "04/12/2026 19:10",
+ "maj": "05/12/2026 13:38",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -285,6 +285,17 @@ window.DATA = {
    "sport": 0,
    "depense": 2250,
    "deficit": 309,
+   "cible": 2100
+  },
+  {
+   "date": "2026-12-05",
+   "type": "Normal",
+   "mange": 704,
+   "prot": 53.3,
+   "base": 2250,
+   "sport": 0,
+   "depense": 2250,
+   "deficit": 1546,
    "cible": 2100
   }
  ],
@@ -2598,6 +2609,29 @@ window.DATA = {
     "qte": "15 g",
     "kcal": 45,
     "prot": 0.8
+   }
+  ],
+  "2026-12-05": [
+   {
+    "repas": "Midi",
+    "aliment": "Soupe Liebig poireaux & noix de St Jacques",
+    "qte": "240 g",
+    "kcal": 127,
+    "prot": 2.2
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Poulet (cru)",
+    "qte": "200 g",
+    "kcal": 227,
+    "prot": 43.6
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Riz (cru)",
+    "qte": "100 g",
+    "kcal": 350,
+    "prot": 7.5
    }
   ]
  },
