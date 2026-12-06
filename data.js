@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "06/12/2026 16:09",
+ "maj": "06/12/2026 16:10",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -301,12 +301,12 @@ window.DATA = {
   {
    "date": "2026-12-06",
    "type": "Normal",
-   "mange": 882,
-   "prot": 82.4,
+   "mange": 937,
+   "prot": 83.1,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 1368,
+   "deficit": 1313,
    "cible": 2100
   }
  ],
@@ -2701,6 +2701,13 @@ window.DATA = {
     "qte": "100 g",
     "kcal": 60,
     "prot": 11
+   },
+   {
+    "repas": "Collation",
+    "aliment": "Chocolat du calendrier de l'avent",
+    "qte": "environ 10 g",
+    "kcal": 55,
+    "prot": 0.7
    }
   ]
  },
