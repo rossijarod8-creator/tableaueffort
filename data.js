@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "06/12/2026 11:32",
+ "maj": "06/12/2026 11:38",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -290,12 +290,12 @@ window.DATA = {
   {
    "date": "2026-12-05",
    "type": "Actif",
-   "mange": 704,
-   "prot": 53.3,
+   "mange": 2004,
+   "prot": 98.3,
    "base": 2250,
    "sport": 330,
    "depense": 2580,
-   "deficit": 1876,
+   "deficit": 576,
    "cible": 2350
   },
   {
@@ -2643,6 +2643,13 @@ window.DATA = {
     "qte": "100 g",
     "kcal": 350,
     "prot": 7.5
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Soirée pizza maison aux anchois (non détaillé)",
+    "qte": "toute la soirée",
+    "kcal": 1300,
+    "prot": 45
    }
   ],
   "2026-12-06": [
