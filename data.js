@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "06/12/2026 14:01",
+ "maj": "06/12/2026 16:09",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -92,34 +92,34 @@ window.DATA = {
   {
    "date": "2026-11-14",
    "type": "Actif",
-   "mange": 2215,
+   "mange": 2237,
    "prot": 205.6,
    "base": 2250,
    "sport": 634,
    "depense": 2884,
-   "deficit": 669,
+   "deficit": 647,
    "cible": 2350
   },
   {
    "date": "2026-11-15",
    "type": "Normal",
-   "mange": 2060,
+   "mange": 2075,
    "prot": 189,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 190,
+   "deficit": 175,
    "cible": 2100
   },
   {
    "date": "2026-11-16",
    "type": "Actif",
-   "mange": 2049,
+   "mange": 2064,
    "prot": 175.9,
    "base": 2250,
    "sport": 502,
    "depense": 2752,
-   "deficit": 703,
+   "deficit": 688,
    "cible": 2350
   },
   {
@@ -136,34 +136,34 @@ window.DATA = {
   {
    "date": "2026-11-18",
    "type": "Actif",
-   "mange": 2200,
+   "mange": 2215,
    "prot": 144.9,
    "base": 2250,
    "sport": 549,
    "depense": 2799,
-   "deficit": 599,
+   "deficit": 584,
    "cible": 2350
   },
   {
    "date": "2026-11-19",
    "type": "Actif",
-   "mange": 2269,
+   "mange": 2284,
    "prot": 144.4,
    "base": 2250,
    "sport": 361,
    "depense": 2611,
-   "deficit": 342,
+   "deficit": 327,
    "cible": 2350
   },
   {
    "date": "2026-11-20",
    "type": "Normal",
-   "mange": 2347,
+   "mange": 2377,
    "prot": 215.5,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": -97,
+   "deficit": -127,
    "cible": 2100
   },
   {
@@ -180,12 +180,12 @@ window.DATA = {
   {
    "date": "2026-11-22",
    "type": "Normal",
-   "mange": 1805,
+   "mange": 1835,
    "prot": 174.5,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 445,
+   "deficit": 415,
    "cible": 2100
   },
   {
@@ -246,23 +246,23 @@ window.DATA = {
   {
    "date": "2026-12-01",
    "type": "Normal",
-   "mange": 1999,
+   "mange": 2012,
    "prot": 121.8,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 251,
+   "deficit": 238,
    "cible": 2100
   },
   {
    "date": "2026-12-02",
    "type": "Normal",
-   "mange": 2025,
+   "mange": 2040,
    "prot": 165.3,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 225,
+   "deficit": 210,
    "cible": 2100
   },
   {
@@ -279,12 +279,12 @@ window.DATA = {
   {
    "date": "2026-12-04",
    "type": "Normal",
-   "mange": 1941,
+   "mange": 1956,
    "prot": 110.5,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 309,
+   "deficit": 294,
    "cible": 2100
   },
   {
@@ -301,12 +301,12 @@ window.DATA = {
   {
    "date": "2026-12-06",
    "type": "Normal",
-   "mange": 867,
+   "mange": 882,
    "prot": 82.4,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 1383,
+   "deficit": 1368,
    "cible": 2100
   }
  ],
@@ -1128,7 +1128,7 @@ window.DATA = {
     "repas": "Collation",
     "aliment": "Pâtes, crues",
     "qte": "50 g",
-    "kcal": 175,
+    "kcal": 182,
     "prot": 6
    },
    {
@@ -1142,7 +1142,7 @@ window.DATA = {
     "repas": "Soir",
     "aliment": "Pâtes, crues",
     "qte": "100 g",
-    "kcal": 350,
+    "kcal": 365,
     "prot": 12
    },
    {
@@ -1200,7 +1200,7 @@ window.DATA = {
     "repas": "Midi",
     "aliment": "Pâtes, crues",
     "qte": "100 g",
-    "kcal": 350,
+    "kcal": 365,
     "prot": 12
    },
    {
@@ -1342,7 +1342,7 @@ window.DATA = {
     "repas": "Midi",
     "aliment": "Pâtes, crues",
     "qte": "100 g",
-    "kcal": 350,
+    "kcal": 365,
     "prot": 12
    },
    {
@@ -1591,7 +1591,7 @@ window.DATA = {
     "repas": "Soir",
     "aliment": "Pâtes, crues",
     "qte": "100 g",
-    "kcal": 350,
+    "kcal": 365,
     "prot": 12
    },
    {
@@ -1649,7 +1649,7 @@ window.DATA = {
     "repas": "Soir",
     "aliment": "Pâtes (crues)",
     "qte": "100 g",
-    "kcal": 350,
+    "kcal": 365,
     "prot": 12
    },
    {
@@ -1707,7 +1707,7 @@ window.DATA = {
     "repas": "Midi",
     "aliment": "Pâtes (crues)",
     "qte": "100 g",
-    "kcal": 350,
+    "kcal": 365,
     "prot": 12
    },
    {
@@ -1763,7 +1763,7 @@ window.DATA = {
     "repas": "Soir",
     "aliment": "Pâtes (crues)",
     "qte": "100 g",
-    "kcal": 350,
+    "kcal": 365,
     "prot": 12
    },
    {
@@ -1893,7 +1893,7 @@ window.DATA = {
     "repas": "Midi",
     "aliment": "Pâtes (crues)",
     "qte": "100 g",
-    "kcal": 350,
+    "kcal": 365,
     "prot": 12
    },
    {
@@ -1949,7 +1949,7 @@ window.DATA = {
     "repas": "Soir",
     "aliment": "Pâtes (crues)",
     "qte": "100 g",
-    "kcal": 350,
+    "kcal": 365,
     "prot": 12
    },
    {
@@ -2423,7 +2423,7 @@ window.DATA = {
     "repas": "Soir",
     "aliment": "Pâtes (crues)",
     "qte": "90 g",
-    "kcal": 315,
+    "kcal": 328,
     "prot": 10.8
    }
   ],
@@ -2446,7 +2446,7 @@ window.DATA = {
     "repas": "Midi",
     "aliment": "Pâtes (crues)",
     "qte": "100 g",
-    "kcal": 350,
+    "kcal": 365,
     "prot": 12
    },
    {
@@ -2611,7 +2611,7 @@ window.DATA = {
     "repas": "Soir",
     "aliment": "Pâtes (crues)",
     "qte": "100 g",
-    "kcal": 350,
+    "kcal": 365,
     "prot": 12
    },
    {
@@ -2678,7 +2678,7 @@ window.DATA = {
     "repas": "Midi",
     "aliment": "Pâtes (crues)",
     "qte": "100 g",
-    "kcal": 350,
+    "kcal": 365,
     "prot": 12
    },
    {
