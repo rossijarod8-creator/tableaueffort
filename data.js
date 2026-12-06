@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "06/12/2026 18:21",
+ "maj": "06/12/2026 21:07",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -301,12 +301,12 @@ window.DATA = {
   {
    "date": "2026-12-06",
    "type": "Normal",
-   "mange": 1092,
-   "prot": 96.1,
+   "mange": 1910,
+   "prot": 169.1,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 1158,
+   "deficit": 340,
    "cible": 2100
   }
  ],
@@ -2715,6 +2715,41 @@ window.DATA = {
     "qte": "2",
     "kcal": 155,
     "prot": 13
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Soupe Liebig (32 kcal / 100 ml)",
+    "qte": "262 g",
+    "kcal": 84,
+    "prot": 1
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Poulet (cru)",
+    "qte": "200 g",
+    "kcal": 227,
+    "prot": 43.6
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Pâtes (crues)",
+    "qte": "100 g",
+    "kcal": 365,
+    "prot": 12
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Skyr nature",
+    "qte": "100 g",
+    "kcal": 60,
+    "prot": 11
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Comté",
+    "qte": "environ 20 g",
+    "kcal": 82,
+    "prot": 5.4
    }
   ]
  },
