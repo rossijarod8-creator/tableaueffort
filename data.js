@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "06/12/2026 12:05",
+ "maj": "06/12/2026 14:01",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -301,12 +301,12 @@ window.DATA = {
   {
    "date": "2026-12-06",
    "type": "Normal",
-   "mange": 762,
-   "prot": 70.6,
+   "mange": 867,
+   "prot": 82.4,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 1488,
+   "deficit": 1383,
    "cible": 2100
   }
  ],
@@ -2687,6 +2687,20 @@ window.DATA = {
     "qte": "93 g",
     "kcal": 26,
     "prot": 1.2
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Fromage fouetté",
+    "qte": "15 g",
+    "kcal": 45,
+    "prot": 0.8
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Skyr nature (dessert)",
+    "qte": "100 g",
+    "kcal": 60,
+    "prot": 11
    }
   ]
  },
