@@ -273,40 +273,50 @@ document.getElementById('chips').innerHTML = `
   <div class="chip"><b>${wkg.toFixed(2).replace('.',',')}</b><span>W/kg</span></div>
   <div class="chip"><b>${P.poids}</b><span>kg</span></div>`;
 
-/* Aujourd'hui (dernier jour saisi) */
+/* Aujourd'hui (avec historique des jours) */
 (function(){
-  const j = last, mange=j.mange, cible=j.cible, pct=Math.min(mange/cible,1);
   const R=72, C=2*Math.PI*R;
-  const reste = cible - mange;
-  const protPct = Math.min(j.prot/P.proteines,1);
-  document.getElementById('todayPanel').innerHTML = `
-    <h2><span class="bar"></span>${enCours?"Aujourd'hui":"Dernier jour"} <span class="daytag ${j.type==='Actif'?'actif':'normal'}">${j.type}</span><small>${dLong(j.date)}</small></h2>
-    <div class="today">
-      <div class="ring">
-        <svg width="170" height="170" viewBox="0 0 170 170">
-          <circle cx="85" cy="85" r="${R}" fill="none" stroke="#0e1420" stroke-width="14"/>
-          <circle cx="85" cy="85" r="${R}" fill="none" stroke="url(#gr)" stroke-width="14" stroke-linecap="round"
-            stroke-dasharray="${C*pct} ${C}"/>
-          <defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff3d00"/><stop offset="1" stop-color="#ffb347"/></linearGradient></defs>
-        </svg>
-        <div class="c"><div><div class="num">${fr(mange)}</div><small>sur ${fr(cible)} kcal</small></div></div>
+  let cur = jours.length-1;
+  function render(){
+    const j = jours[cur], mange=j.mange, cible=j.cible, pct=Math.min(mange/cible,1);
+    const reste = cible - mange;
+    const protPct = Math.min(j.prot/P.proteines,1);
+    const today = enCours && j===last;
+    const titre = today ? "Aujourd'hui" : (j===last ? "Dernier jour" : "Journée");
+    const opts = jours.map((x,i)=>({x,i})).reverse().map(({x,i})=>
+      `<option value="${i}" ${i===cur?'selected':''}>${dLong(x.date)} · ${x.type}${enCours && x===last?' (aujourd\'hui)':''}</option>`).join('');
+    document.getElementById('todayPanel').innerHTML = `
+      <h2><span class="bar"></span>${titre} <span class="daytag ${j.type==='Actif'?'actif':'normal'}">${j.type}</span><small>${dLong(j.date)}</small></h2>
+      <div style="margin-bottom:12px"><select id="todaySel" style="width:100%" aria-label="Choisir le jour">${opts}</select></div>
+      <div class="today">
+        <div class="ring">
+          <svg width="170" height="170" viewBox="0 0 170 170">
+            <circle cx="85" cy="85" r="${R}" fill="none" stroke="#0e1420" stroke-width="14"/>
+            <circle cx="85" cy="85" r="${R}" fill="none" stroke="url(#gr)" stroke-width="14" stroke-linecap="round"
+              stroke-dasharray="${C*pct} ${C}"/>
+            <defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff3d00"/><stop offset="1" stop-color="#ffb347"/></linearGradient></defs>
+          </svg>
+          <div class="c"><div><div class="num">${fr(mange)}</div><small>sur ${fr(cible)} kcal</small></div></div>
+        </div>
+        <div class="meters">
+          <div class="meter">
+            <div class="top"><span class="lbl">${today?'Reste à manger':'Écart avec la cible'}</span><span class="num">${today ? (reste>0?fr(reste):0) : (reste>=0 ? fr(reste)+' sous' : fr(-reste)+' au-dessus')} <small>kcal</small></span></div>
+            <div class="track"><div class="fill" style="width:${pct*100}%;background:var(--accent)"></div></div>
+          </div>
+          <div class="meter">
+            <div class="top"><span class="lbl">Protéines</span><span class="num">${fr1(j.prot)} <small>/ ${P.proteines} g</small></span></div>
+            <div class="track"><div class="fill" style="width:${protPct*100}%;background:var(--z3)"></div></div>
+          </div>
+          <div class="meter">
+            <div class="top"><span class="lbl">Sport</span><span class="num">${fr(j.sport)} <small>kcal brûlées</small></span></div>
+            <div class="track"><div class="fill" style="width:${Math.min(j.sport/900,1)*100}%;background:var(--z2)"></div></div>
+          </div>
+        </div>
       </div>
-      <div class="meters">
-        <div class="meter">
-          <div class="top"><span class="lbl">Reste à manger</span><span class="num">${reste>0?fr(reste):0} <small>kcal</small></span></div>
-          <div class="track"><div class="fill" style="width:${pct*100}%;background:var(--accent)"></div></div>
-        </div>
-        <div class="meter">
-          <div class="top"><span class="lbl">Protéines</span><span class="num">${fr1(j.prot)} <small>/ ${P.proteines} g</small></span></div>
-          <div class="track"><div class="fill" style="width:${protPct*100}%;background:var(--z3)"></div></div>
-        </div>
-        <div class="meter">
-          <div class="top"><span class="lbl">Sport</span><span class="num">${fr(j.sport)} <small>kcal brûlées</small></span></div>
-          <div class="track"><div class="fill" style="width:${Math.min(j.sport/900,1)*100}%;background:var(--z2)"></div></div>
-        </div>
-      </div>
-    </div>
-    <p class="note">${enCours?"Journée en cours : le déficit se calcule quand tous les repas sont notés.":"Déficit du jour : "+fr(j.deficit)+" kcal."}</p>`;
+      <p class="note">${today?"Journée en cours : le déficit se calcule quand tous les repas sont notés.":"Déficit du jour : "+fr(j.deficit)+" kcal."}</p>`;
+    document.getElementById('todaySel').addEventListener('change', e=>{ cur = +e.target.value; render(); });
+  }
+  render();
 })();
 
 /* Dernière activité (avec historique) */
