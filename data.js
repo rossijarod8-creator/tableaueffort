@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "07/12/2026 20:16",
+ "maj": "07/12/2026 20:24",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -312,12 +312,12 @@ window.DATA = {
   {
    "date": "2026-12-07",
    "type": "Actif",
-   "mange": 1680,
-   "prot": 144.5,
+   "mange": 2093,
+   "prot": 159.3,
    "base": 2250,
    "sport": 539,
    "depense": 2789,
-   "deficit": 1109,
+   "deficit": 696,
    "cible": 2350
   }
  ],
@@ -2805,6 +2805,27 @@ window.DATA = {
     "qte": "1",
     "kcal": 105,
     "prot": 1.5
+   },
+   {
+    "repas": "Collation",
+    "aliment": "Nems cuits à l'air fryer, sans sauce",
+    "qte": "2",
+    "kcal": 270,
+    "prot": 11
+   },
+   {
+    "repas": "Collation",
+    "aliment": "Pain de mie",
+    "qte": "1 tranche",
+    "kcal": 98,
+    "prot": 3
+   },
+   {
+    "repas": "Collation",
+    "aliment": "Fromage fouetté",
+    "qte": "15 g",
+    "kcal": 45,
+    "prot": 0.8
    },
    {
     "repas": "Soir",
