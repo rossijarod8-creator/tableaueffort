@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "06/12/2026 21:07",
+ "maj": "07/12/2026 18:29",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -307,6 +307,17 @@ window.DATA = {
    "sport": 0,
    "depense": 2250,
    "deficit": 340,
+   "cible": 2100
+  },
+  {
+   "date": "2026-12-07",
+   "type": "Normal",
+   "mange": 919,
+   "prot": 75.6,
+   "base": 2250,
+   "sport": 0,
+   "depense": 2250,
+   "deficit": 1331,
    "cible": 2100
   }
  ],
@@ -2750,6 +2761,50 @@ window.DATA = {
     "qte": "environ 20 g",
     "kcal": 82,
     "prot": 5.4
+   }
+  ],
+  "2026-12-07": [
+   {
+    "repas": "Midi",
+    "aliment": "Soupe Liebig (32 kcal / 100 ml)",
+    "qte": "262 g",
+    "kcal": 84,
+    "prot": 1
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Poulet (cru)",
+    "qte": "200 g",
+    "kcal": 227,
+    "prot": 43.6
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Pâtes (crues)",
+    "qte": "100 g",
+    "kcal": 365,
+    "prot": 12
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Skyr nature",
+    "qte": "100 g",
+    "kcal": 60,
+    "prot": 11
+   },
+   {
+    "repas": "Collation",
+    "aliment": "Œuf dur",
+    "qte": "1",
+    "kcal": 78,
+    "prot": 6.5
+   },
+   {
+    "repas": "Collation",
+    "aliment": "Barre de céréales",
+    "qte": "1",
+    "kcal": 105,
+    "prot": 1.5
    }
   ]
  },
