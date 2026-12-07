@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "07/12/2026 18:29",
+ "maj": "07/12/2026 19:51",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -311,14 +311,14 @@ window.DATA = {
   },
   {
    "date": "2026-12-07",
-   "type": "Normal",
+   "type": "Actif",
    "mange": 919,
    "prot": 75.6,
    "base": 2250,
-   "sport": 0,
-   "depense": 2250,
-   "deficit": 1331,
-   "cible": 2100
+   "sport": 539,
+   "depense": 2789,
+   "deficit": 1870,
+   "cible": 2350
   }
  ],
  "repas": {
@@ -2978,6 +2978,22 @@ window.DATA = {
    "zone": 2,
    "note": "R.G.V. in France · reprise après un rhume, arrêtée à 38 min sur 60 (respiration et jambes difficiles)",
    "records": []
+  },
+  {
+   "date": "2026-12-07",
+   "titre": "Bikes France Monday Workout (E) – sortie de groupe",
+   "type": "endurance",
+   "km": 32.25,
+   "duree": "1:01:05",
+   "watts": 153,
+   "vitesse": 31.7,
+   "denivele": 169,
+   "kcal": 539,
+   "zone": 2,
+   "note": "Miles of Isles (Watopia) · première vraie séance après le rhume · avec 14 autres personnes",
+   "records": [
+    "Record personnel : Epic KOM Reverse to Jungle Intersection"
+   ]
   }
  ],
  "recettes": [
