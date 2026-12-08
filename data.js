@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "07/12/2026 20:48",
+ "maj": "08/12/2026 19:52",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -319,6 +319,17 @@ window.DATA = {
    "depense": 2789,
    "deficit": 636,
    "cible": 2350
+  },
+  {
+   "date": "2026-12-08",
+   "type": "Normal",
+   "mange": 835,
+   "prot": 33,
+   "base": 2250,
+   "sport": 0,
+   "depense": 2250,
+   "deficit": 1415,
+   "cible": 2100
   }
  ],
  "repas": {
@@ -2868,6 +2879,29 @@ window.DATA = {
     "qte": "100 g",
     "kcal": 60,
     "prot": 11
+   }
+  ],
+  "2026-12-08": [
+   {
+    "repas": "Soir",
+    "aliment": "Planche apéro (1/4 d'une planche à 4)",
+    "qte": "1 part",
+    "kcal": 330,
+    "prot": 14
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Saucisson (1/3 d'un saucisson à 3)",
+    "qte": "1 part",
+    "kcal": 300,
+    "prot": 17
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Bière",
+    "qte": "50 cl",
+    "kcal": 205,
+    "prot": 2
    }
   ]
  },
