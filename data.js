@@ -323,12 +323,12 @@ window.DATA = {
   {
    "date": "2026-12-08",
    "type": "Normal",
-   "mange": 835,
-   "prot": 33,
+   "mange": 1674,
+   "prot": 108.4,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 1415,
+   "deficit": 576,
    "cible": 2100
   }
  ],
@@ -2902,6 +2902,48 @@ window.DATA = {
     "qte": "50 cl",
     "kcal": 205,
     "prot": 2
+   },
+   {
+    "repas": "Matin",
+    "aliment": "Œuf dur",
+    "qte": "1",
+    "kcal": 78,
+    "prot": 6.5
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Soupe Liebig (32 kcal / 100 ml)",
+    "qte": "250 ml",
+    "kcal": 81,
+    "prot": 1
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Poulet (cru)",
+    "qte": "200 g",
+    "kcal": 227,
+    "prot": 43.6
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Poivrons",
+    "qte": "100 g",
+    "kcal": 28,
+    "prot": 1.3
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Pâtes (crues)",
+    "qte": "100 g",
+    "kcal": 365,
+    "prot": 12
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Skyr nature",
+    "qte": "100 g",
+    "kcal": 60,
+    "prot": 11
    }
   ]
  },
