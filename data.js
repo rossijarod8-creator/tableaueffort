@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "09/12/2026 18:10",
+ "maj": "09/12/2026 18:19",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -334,12 +334,12 @@ window.DATA = {
   {
    "date": "2026-12-09",
    "type": "Normal",
-   "mange": 866,
-   "prot": 91.4,
+   "mange": 971,
+   "prot": 92.9,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 1384,
+   "deficit": 1279,
    "cible": 2100
   }
  ],
@@ -2992,6 +2992,13 @@ window.DATA = {
     "qte": "200 g (2 pots)",
     "kcal": 120,
     "prot": 22
+   },
+   {
+    "repas": "Collation",
+    "aliment": "Barre de céréales (nougat), avant le sport",
+    "qte": "1",
+    "kcal": 105,
+    "prot": 1.5
    }
   ]
  },
