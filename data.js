@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "09/12/2026 20:30",
+ "maj": "09/12/2026 20:34",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -334,12 +334,12 @@ window.DATA = {
   {
    "date": "2026-12-09",
    "type": "Actif",
-   "mange": 1830,
-   "prot": 163,
+   "mange": 1923,
+   "prot": 164.4,
    "base": 2250,
    "sport": 604,
    "depense": 2854,
-   "deficit": 1024,
+   "deficit": 931,
    "cible": 2350
   }
  ],
@@ -3034,6 +3034,20 @@ window.DATA = {
     "qte": "15 g",
     "kcal": 62,
     "prot": 4.1
+   },
+   {
+    "repas": "Collation",
+    "aliment": "Kinder Mini Eggs (calendrier de l'avent)",
+    "qte": "1 pièce (environ 8 g)",
+    "kcal": 47,
+    "prot": 0.7
+   },
+   {
+    "repas": "Collation",
+    "aliment": "Kinder Mini Moulage (calendrier de l'avent)",
+    "qte": "1 pièce (environ 8 g)",
+    "kcal": 46,
+    "prot": 0.7
    }
   ]
  },
