@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "09/12/2026 18:29",
+ "maj": "09/12/2026 20:00",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -333,14 +333,14 @@ window.DATA = {
   },
   {
    "date": "2026-12-09",
-   "type": "Normal",
+   "type": "Actif",
    "mange": 971,
    "prot": 92.9,
    "base": 2250,
-   "sport": 0,
-   "depense": 2250,
-   "deficit": 1279,
-   "cible": 2100
+   "sport": 604,
+   "depense": 2854,
+   "deficit": 1883,
+   "cible": 2350
   }
  ],
  "repas": {
@@ -3187,6 +3187,22 @@ window.DATA = {
    "note": "Miles of Isles (Watopia) · première vraie séance après le rhume · avec 14 autres personnes",
    "records": [
     "Record personnel : Epic KOM Reverse to Jungle Intersection"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "titre": "Bikes France Wednesday WorkOut (E) – sortie de groupe",
+   "type": "endurance",
+   "km": 36.11,
+   "duree": "1:01:11",
+   "watts": 170,
+   "vitesse": 35.4,
+   "denivele": 18,
+   "kcal": 604,
+   "zone": 2,
+   "note": "4 x 4 Min Lightning Laps (Watopia) · avec 35 autres personnes",
+   "records": [
+    "2e meilleure puissance sur 1 heure"
    ]
   }
  ],
