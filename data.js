@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "09/12/2026 20:36",
+ "maj": "09/12/2026 20:52",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -334,12 +334,12 @@ window.DATA = {
   {
    "date": "2026-12-09",
    "type": "Actif",
-   "mange": 1928,
-   "prot": 164.5,
+   "mange": 2162,
+   "prot": 195.6,
    "base": 2250,
    "sport": 604,
    "depense": 2854,
-   "deficit": 926,
+   "deficit": 692,
    "cible": 2350
   }
  ],
@@ -3055,6 +3055,20 @@ window.DATA = {
     "qte": "15 g (10 à 20 g)",
     "kcal": 5,
     "prot": 0.1
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Steak haché 5 % (cru)",
+    "qte": "125 g",
+    "kcal": 156,
+    "prot": 26
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Comté",
+    "qte": "19 g",
+    "kcal": 78,
+    "prot": 5.1
    }
   ]
  },
