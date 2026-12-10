@@ -1,9 +1,9 @@
 window.DATA = {
- "maj": "09/12/2026 20:52",
+ "maj": "10/12/2026 06:32",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
-  "poids": 88.7,
+  "poids": 88.2,
   "taille": 175,
   "age": 28,
   "cibleNormal": 2100,
