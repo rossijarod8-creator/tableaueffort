@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "10/12/2026 13:02",
+ "maj": "10/12/2026 18:29",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -345,12 +345,12 @@ window.DATA = {
   {
    "date": "2026-12-10",
    "type": "Normal",
-   "mange": 1000,
+   "mange": 1139,
    "prot": 35,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 1250,
+   "deficit": 1111,
    "cible": 2100
   }
  ],
@@ -3089,6 +3089,13 @@ window.DATA = {
     "qte": "1 pizza (valeur donnée par Jarod)",
     "kcal": 1000,
     "prot": 35
+   },
+   {
+    "repas": "Collation",
+    "aliment": "Coca-Cola",
+    "qte": "33 cl",
+    "kcal": 139,
+    "prot": 0
    }
   ]
  },
