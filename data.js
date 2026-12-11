@@ -356,12 +356,12 @@ window.DATA = {
   {
    "date": "2026-12-11",
    "type": "Normal",
-   "mange": 1726,
-   "prot": 104.7,
+   "mange": 1626,
+   "prot": 98.7,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 524,
+   "deficit": 624,
    "cible": 2100
   }
  ],
@@ -3154,10 +3154,10 @@ window.DATA = {
    },
    {
     "repas": "Collation",
-    "aliment": "Fromage",
+    "aliment": "Coulommiers Chêne d'Argent (Lidl)",
     "qte": "150 g",
-    "kcal": 525,
-    "prot": 33
+    "kcal": 425,
+    "prot": 27
    },
    {
     "repas": "Collation",
