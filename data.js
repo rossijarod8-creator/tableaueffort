@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "10/12/2026 19:29",
+ "maj": "11/12/2026 17:32",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -351,6 +351,17 @@ window.DATA = {
    "sport": 0,
    "depense": 2250,
    "deficit": 425,
+   "cible": 2100
+  },
+  {
+   "date": "2026-12-11",
+   "type": "Normal",
+   "mange": 1726,
+   "prot": 104.7,
+   "base": 2250,
+   "sport": 0,
+   "depense": 2250,
+   "deficit": 524,
    "cible": 2100
   }
  ],
@@ -3117,6 +3128,43 @@ window.DATA = {
     "qte": "100 g",
     "kcal": 350,
     "prot": 7.5
+   }
+  ],
+  "2026-12-11": [
+   {
+    "repas": "Midi",
+    "aliment": "Soupe",
+    "qte": "300 g (109 kcal le tout)",
+    "kcal": 109,
+    "prot": 3.6
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Poulet (cru)",
+    "qte": "200 g",
+    "kcal": 227,
+    "prot": 43.6
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Riz (cru)",
+    "qte": "100 g",
+    "kcal": 350,
+    "prot": 7.5
+   },
+   {
+    "repas": "Collation",
+    "aliment": "Fromage",
+    "qte": "150 g",
+    "kcal": 525,
+    "prot": 33
+   },
+   {
+    "repas": "Collation",
+    "aliment": "Baguette croustillante Lidl",
+    "qte": "3/4 de baguette (environ 190 g)",
+    "kcal": 515,
+    "prot": 17
    }
   ]
  },
