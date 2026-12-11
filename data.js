@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "11/12/2026 17:32",
+ "maj": "11/12/2026 20:53",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -356,12 +356,12 @@ window.DATA = {
   {
    "date": "2026-12-11",
    "type": "Normal",
-   "mange": 1626,
-   "prot": 98.7,
+   "mange": 2365,
+   "prot": 140.2,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 624,
+   "deficit": -115,
    "cible": 2100
   }
  ],
@@ -3155,16 +3155,16 @@ window.DATA = {
    {
     "repas": "Collation",
     "aliment": "Coulommiers Chêne d'Argent (Lidl)",
-    "qte": "150 g",
-    "kcal": 425,
-    "prot": 27
+    "qte": "350 g (boîte entière)",
+    "kcal": 991,
+    "prot": 63
    },
    {
     "repas": "Collation",
     "aliment": "Baguette croustillante Lidl",
-    "qte": "3/4 de baguette (environ 190 g)",
-    "kcal": 515,
-    "prot": 17
+    "qte": "1 baguette entière (environ 250 g)",
+    "kcal": 688,
+    "prot": 22.5
    }
   ]
  },
