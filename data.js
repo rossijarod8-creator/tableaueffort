@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "12/12/2026 19:08",
+ "maj": "12/12/2026 19:09",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -367,12 +367,12 @@ window.DATA = {
   {
    "date": "2026-12-12",
    "type": "Actif",
-   "mange": 1322,
-   "prot": 91.8,
+   "mange": 1249,
+   "prot": 90,
    "base": 2250,
    "sport": 502,
    "depense": 2752,
-   "deficit": 1430,
+   "deficit": 1503,
    "cible": 2350
   }
  ],
@@ -3224,16 +3224,16 @@ window.DATA = {
    {
     "repas": "Soir",
     "aliment": "Pain de mie",
-    "qte": "2,5 tranches (97 kcal chacune)",
-    "kcal": 243,
-    "prot": 6.3
+    "qte": "2 tranches (97 kcal chacune)",
+    "kcal": 194,
+    "prot": 5
    },
    {
     "repas": "Soir",
     "aliment": "Fromage fouetté Lidl",
-    "qte": "50 g (20 g par tranche)",
-    "kcal": 121,
-    "prot": 2.7
+    "qte": "40 g (20 g par tranche)",
+    "kcal": 97,
+    "prot": 2.2
    }
   ]
  },
