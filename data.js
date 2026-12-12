@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "12/12/2026 12:18",
+ "maj": "12/12/2026 16:34",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -366,14 +366,14 @@ window.DATA = {
   },
   {
    "date": "2026-12-12",
-   "type": "Normal",
+   "type": "Actif",
    "mange": 958,
    "prot": 82.8,
    "base": 2250,
-   "sport": 0,
-   "depense": 2250,
-   "deficit": 1292,
-   "cible": 2100
+   "sport": 502,
+   "depense": 2752,
+   "deficit": 1794,
+   "cible": 2350
   }
  ],
  "repas": {
@@ -3424,6 +3424,22 @@ window.DATA = {
    "note": "4 x 4 Min Lightning Laps (Watopia) · avec 35 autres personnes",
    "records": [
     "2e meilleure puissance sur 1 heure"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "titre": "Zwift Race: Stage 1 – Zwift Crit Club – Lightning Lap (D)",
+   "type": "course",
+   "km": 25.27,
+   "duree": "39:40",
+   "watts": 205,
+   "vitesse": 38.2,
+   "denivele": 18,
+   "kcal": 502,
+   "zone": 4,
+   "note": "1 x 4 Min Lightning Lap (Watopia) · avec 21 autres personnes",
+   "records": [
+    "2e meilleure puissance sur 30 minutes"
    ]
   }
  ],
