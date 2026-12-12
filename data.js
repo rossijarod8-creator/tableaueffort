@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "12/12/2026 12:12",
+ "maj": "12/12/2026 12:16",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -279,12 +279,12 @@ window.DATA = {
   {
    "date": "2026-12-04",
    "type": "Normal",
-   "mange": 1956,
+   "mange": 1947,
    "prot": 110.5,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 294,
+   "deficit": 303,
    "cible": 2100
   },
   {
@@ -301,23 +301,23 @@ window.DATA = {
   {
    "date": "2026-12-06",
    "type": "Normal",
-   "mange": 1910,
+   "mange": 1901,
    "prot": 169.1,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 340,
+   "deficit": 349,
    "cible": 2100
   },
   {
    "date": "2026-12-07",
    "type": "Actif",
-   "mange": 2153,
+   "mange": 2144,
    "prot": 170.3,
    "base": 2250,
    "sport": 539,
    "depense": 2789,
-   "deficit": 636,
+   "deficit": 645,
    "cible": 2350
   },
   {
@@ -367,12 +367,12 @@ window.DATA = {
   {
    "date": "2026-12-12",
    "type": "Normal",
-   "mange": 913,
-   "prot": 71.7,
+   "mange": 898,
+   "prot": 71.8,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 1337,
+   "deficit": 1352,
    "cible": 2100
   }
  ],
@@ -2682,9 +2682,9 @@ window.DATA = {
    },
    {
     "repas": "Soir",
-    "aliment": "Fromage fouetté",
+    "aliment": "Fromage fouetté Lidl",
     "qte": "15 g",
-    "kcal": 45,
+    "kcal": 36,
     "prot": 0.8
    }
   ],
@@ -2756,9 +2756,9 @@ window.DATA = {
    },
    {
     "repas": "Midi",
-    "aliment": "Fromage fouetté",
+    "aliment": "Fromage fouetté Lidl",
     "qte": "15 g",
-    "kcal": 45,
+    "kcal": 36,
     "prot": 0.8
    },
    {
@@ -2877,9 +2877,9 @@ window.DATA = {
    },
    {
     "repas": "Collation",
-    "aliment": "Fromage fouetté",
+    "aliment": "Fromage fouetté Lidl",
     "qte": "15 g",
-    "kcal": 45,
+    "kcal": 36,
     "prot": 0.8
    },
    {
@@ -3209,10 +3209,10 @@ window.DATA = {
    },
    {
     "repas": "Midi",
-    "aliment": "Fromage fouetté (crème fouettée)",
+    "aliment": "Fromage fouetté Lidl",
     "qte": "25 g",
-    "kcal": 75,
-    "prot": 1.3
+    "kcal": 60,
+    "prot": 1.4
    }
   ]
  },
