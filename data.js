@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "11/12/2026 20:53",
+ "maj": "12/12/2026 11:39",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -362,6 +362,17 @@ window.DATA = {
    "sport": 0,
    "depense": 2250,
    "deficit": -115,
+   "cible": 2100
+  },
+  {
+   "date": "2026-12-12",
+   "type": "Normal",
+   "mange": 156,
+   "prot": 13,
+   "base": 2250,
+   "sport": 0,
+   "depense": 2250,
+   "deficit": 2094,
    "cible": 2100
   }
  ],
@@ -3165,6 +3176,15 @@ window.DATA = {
     "qte": "1 baguette entière (environ 250 g)",
     "kcal": 688,
     "prot": 22.5
+   }
+  ],
+  "2026-12-12": [
+   {
+    "repas": "Matin",
+    "aliment": "Œufs",
+    "qte": "2 œufs",
+    "kcal": 156,
+    "prot": 13
    }
   ]
  },
