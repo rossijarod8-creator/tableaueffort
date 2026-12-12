@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "12/12/2026 11:39",
+ "maj": "12/12/2026 11:41",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -367,12 +367,12 @@ window.DATA = {
   {
    "date": "2026-12-12",
    "type": "Normal",
-   "mange": 156,
-   "prot": 13,
+   "mange": 838,
+   "prot": 70.4,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 2094,
+   "deficit": 1412,
    "cible": 2100
   }
  ],
@@ -3185,6 +3185,27 @@ window.DATA = {
     "qte": "2 œufs",
     "kcal": 156,
     "prot": 13
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Soupe de légumes Liebig",
+    "qte": "300 ml (1 bol)",
+    "kcal": 90,
+    "prot": 1.8
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Pâtes (crues)",
+    "qte": "100 g",
+    "kcal": 365,
+    "prot": 12
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Poulet (cru)",
+    "qte": "200 g",
+    "kcal": 227,
+    "prot": 43.6
    }
   ]
  },
