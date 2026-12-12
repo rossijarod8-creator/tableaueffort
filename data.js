@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "12/12/2026 19:09",
+ "maj": "12/12/2026 19:13",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -367,12 +367,12 @@ window.DATA = {
   {
    "date": "2026-12-12",
    "type": "Actif",
-   "mange": 1249,
-   "prot": 90,
+   "mange": 1958,
+   "prot": 148,
    "base": 2250,
    "sport": 502,
    "depense": 2752,
-   "deficit": 1503,
+   "deficit": 794,
    "cible": 2350
   }
  ],
@@ -3234,6 +3234,27 @@ window.DATA = {
     "qte": "40 g (20 g par tranche)",
     "kcal": 97,
     "prot": 2.2
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Soupe poivron rouge et tomate Maggi",
+    "qte": "300 ml",
+    "kcal": 117,
+    "prot": 2.4
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Pâtes (crues)",
+    "qte": "100 g",
+    "kcal": 365,
+    "prot": 12
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Poulet (cru)",
+    "qte": "200 g",
+    "kcal": 227,
+    "prot": 43.6
    }
   ]
  },
