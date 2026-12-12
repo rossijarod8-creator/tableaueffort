@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "12/12/2026 11:41",
+ "maj": "12/12/2026 12:12",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -367,12 +367,12 @@ window.DATA = {
   {
    "date": "2026-12-12",
    "type": "Normal",
-   "mange": 838,
-   "prot": 70.4,
+   "mange": 913,
+   "prot": 71.7,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 1412,
+   "deficit": 1337,
    "cible": 2100
   }
  ],
@@ -3206,6 +3206,13 @@ window.DATA = {
     "qte": "200 g",
     "kcal": 227,
     "prot": 43.6
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Fromage fouetté (crème fouettée)",
+    "qte": "25 g",
+    "kcal": 75,
+    "prot": 1.3
    }
   ]
  },
