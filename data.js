@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "12/12/2026 19:52",
+ "maj": "13/12/2026 12:44",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -374,6 +374,17 @@ window.DATA = {
    "depense": 2752,
    "deficit": 674,
    "cible": 2350
+  },
+  {
+   "date": "2026-12-13",
+   "type": "Normal",
+   "mange": 949,
+   "prot": 102,
+   "base": 2250,
+   "sport": 0,
+   "depense": 2250,
+   "deficit": 1301,
+   "cible": 2100
   }
  ],
  "repas": {
@@ -3258,6 +3269,43 @@ window.DATA = {
    },
    {
     "repas": "Soir",
+    "aliment": "Skyr",
+    "qte": "2 pots (200 g)",
+    "kcal": 120,
+    "prot": 22
+   }
+  ],
+  "2026-12-13": [
+   {
+    "repas": "Matin",
+    "aliment": "Skyr",
+    "qte": "2 pots (200 g)",
+    "kcal": 120,
+    "prot": 22
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Soupe poivron rouge et tomate Maggi",
+    "qte": "300 ml",
+    "kcal": 117,
+    "prot": 2.4
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Pâtes (crues)",
+    "qte": "100 g",
+    "kcal": 365,
+    "prot": 12
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Poulet (cru)",
+    "qte": "200 g",
+    "kcal": 227,
+    "prot": 43.6
+   },
+   {
+    "repas": "Midi",
     "aliment": "Skyr",
     "qte": "2 pots (200 g)",
     "kcal": 120,
