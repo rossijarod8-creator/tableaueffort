@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "13/12/2026 12:44",
+ "maj": "13/12/2026 16:06",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -377,14 +377,14 @@ window.DATA = {
   },
   {
    "date": "2026-12-13",
-   "type": "Normal",
+   "type": "Actif",
    "mange": 949,
    "prot": 102,
    "base": 2250,
-   "sport": 0,
-   "depense": 2250,
-   "deficit": 1301,
-   "cible": 2100
+   "sport": 446,
+   "depense": 2696,
+   "deficit": 1747,
+   "cible": 2350
   }
  ],
  "repas": {
@@ -3530,6 +3530,38 @@ window.DATA = {
    "note": "1 x 4 Min Lightning Lap (Watopia) · avec 21 autres personnes",
    "records": [
     "2e meilleure puissance sur 30 minutes"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "titre": "Zwift – Tempus Fugit in Watopia",
+   "type": "endurance",
+   "km": 20.05,
+   "duree": "36:57",
+   "watts": 159,
+   "vitesse": 32.6,
+   "denivele": 33,
+   "kcal": 336,
+   "zone": 2,
+   "note": "Sortie de groupe tranquille après ta course d'hier · avec 11 autres personnes",
+   "records": [
+    "2e meilleur temps : Fuego Flats Forward Sprint"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "titre": "Zwift – Classique in London",
+   "type": "endurance",
+   "km": 6.16,
+   "duree": "11:11",
+   "watts": 173,
+   "vitesse": 33.1,
+   "denivele": 25,
+   "kcal": 110,
+   "zone": 2,
+   "note": "Courte sortie enchaînée avec la précédente · avec 7 autres personnes",
+   "records": [
+    "Record personnel : The Mall Sprint Forward"
    ]
   }
  ],
