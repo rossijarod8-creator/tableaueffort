@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "14/12/2026 18:13",
+ "maj": "14/12/2026 19:51",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -388,14 +388,14 @@ window.DATA = {
   },
   {
    "date": "2026-12-14",
-   "type": "Normal",
+   "type": "Actif",
    "mange": 2155,
    "prot": 130.3,
    "base": 2250,
-   "sport": 0,
-   "depense": 2250,
-   "deficit": 95,
-   "cible": 2100
+   "sport": 546,
+   "depense": 2796,
+   "deficit": 641,
+   "cible": 2350
   }
  ],
  "repas": {
@@ -3646,6 +3646,20 @@ window.DATA = {
    "records": [
     "Record personnel : The Mall Sprint Forward"
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "titre": "Bikes France Monday Workout (E) – Power to the Portal",
+   "type": "endurance",
+   "km": 21.89,
+   "duree": "1:02:45",
+   "watts": 151,
+   "vitesse": 20.9,
+   "denivele": 431,
+   "kcal": 546,
+   "zone": 2,
+   "note": "Group Workout dans Watopia · avec 10 autres personnes",
+   "records": []
   }
  ],
  "recettes": [
