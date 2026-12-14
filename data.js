@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "14/12/2026 18:04",
+ "maj": "14/12/2026 18:11",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -389,12 +389,12 @@ window.DATA = {
   {
    "date": "2026-12-14",
    "type": "Normal",
-   "mange": 1320,
-   "prot": 64.8,
+   "mange": 1790,
+   "prot": 118.3,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 930,
+   "deficit": 460,
    "cible": 2100
   }
  ],
@@ -3372,6 +3372,20 @@ window.DATA = {
     "qte": "1 barre",
     "kcal": 105,
     "prot": 1.3
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Bœuf bourguignon (viande braisée avec sa sauce)",
+    "qte": "200 g",
+    "kcal": 400,
+    "prot": 52
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Carottes et oignons du bourguignon",
+    "qte": "environ 150 g",
+    "kcal": 70,
+    "prot": 1.5
    }
   ]
  },
