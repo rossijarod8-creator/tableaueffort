@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "14/12/2026 20:30",
+ "maj": "14/12/2026 21:44",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -389,12 +389,12 @@ window.DATA = {
   {
    "date": "2026-12-14",
    "type": "Actif",
-   "mange": 2555,
-   "prot": 156.3,
+   "mange": 2610,
+   "prot": 157.1,
    "base": 2250,
    "sport": 546,
    "depense": 2796,
-   "deficit": 241,
+   "deficit": 186,
    "cible": 2350
   }
  ],
@@ -3407,6 +3407,20 @@ window.DATA = {
     "qte": "4 chocolats à 70 kcal",
     "kcal": 280,
     "prot": 4
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Schoko-Bons (Kinder)",
+    "qte": "1 bonbon (environ 4,5 g)",
+    "kcal": 25,
+    "prot": 0.4
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Mini chocolat du calendrier de l'Avent",
+    "qte": "1 pièce (environ 5 g)",
+    "kcal": 30,
+    "prot": 0.4
    }
   ]
  },
