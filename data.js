@@ -389,12 +389,12 @@ window.DATA = {
   {
    "date": "2026-12-14",
    "type": "Actif",
-   "mange": 2275,
-   "prot": 152.3,
+   "mange": 2555,
+   "prot": 156.3,
    "base": 2250,
    "sport": 546,
    "depense": 2796,
-   "deficit": 521,
+   "deficit": 241,
    "cible": 2350
   }
  ],
@@ -3400,6 +3400,13 @@ window.DATA = {
     "qte": "2 pots (200 g)",
     "kcal": 120,
     "prot": 22
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Chocolats (PTN)",
+    "qte": "4 chocolats à 70 kcal",
+    "kcal": 280,
+    "prot": 4
    }
   ]
  },
