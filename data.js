@@ -389,12 +389,12 @@ window.DATA = {
   {
    "date": "2026-12-14",
    "type": "Normal",
-   "mange": 1215,
-   "prot": 63.5,
+   "mange": 1320,
+   "prot": 64.8,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 1035,
+   "deficit": 930,
    "cible": 2100
   }
  ],
@@ -3365,6 +3365,13 @@ window.DATA = {
     "qte": "1 pot (100 g)",
     "kcal": 60,
     "prot": 11
+   },
+   {
+    "repas": "Collation",
+    "aliment": "Barre de nougat",
+    "qte": "1 barre",
+    "kcal": 105,
+    "prot": 1.3
    }
   ]
  },
