@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "13/12/2026 23:49",
+ "maj": "14/12/2026 12:14",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -385,6 +385,17 @@ window.DATA = {
    "depense": 2696,
    "deficit": 647,
    "cible": 2350
+  },
+  {
+   "date": "2026-12-14",
+   "type": "Normal",
+   "mange": 755,
+   "prot": 37.5,
+   "base": 2250,
+   "sport": 0,
+   "depense": 2250,
+   "deficit": 1495,
+   "cible": 2100
   }
  ],
  "repas": {
@@ -3317,6 +3328,29 @@ window.DATA = {
     "qte": "1 tacos",
     "kcal": 1100,
     "prot": 50
+   }
+  ],
+  "2026-12-14": [
+   {
+    "repas": "Midi",
+    "aliment": "Poulet sauce crémeuse au curry (plat à emporter)",
+    "qte": "environ 180 g (estimé sur photo)",
+    "kcal": 300,
+    "prot": 26
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Riz blanc cuit (plat à emporter)",
+    "qte": "environ 220 g (estimé sur photo)",
+    "kcal": 290,
+    "prot": 6
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Petit pain",
+    "qte": "1 petit pain (environ 60 g)",
+    "kcal": 165,
+    "prot": 5.5
    }
   ]
  },
