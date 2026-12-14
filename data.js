@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "14/12/2026 12:14",
+ "maj": "14/12/2026 12:16",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -389,12 +389,12 @@ window.DATA = {
   {
    "date": "2026-12-14",
    "type": "Normal",
-   "mange": 755,
-   "prot": 37.5,
+   "mange": 1155,
+   "prot": 52.5,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 1495,
+   "deficit": 1095,
    "cible": 2100
   }
  ],
@@ -3351,6 +3351,13 @@ window.DATA = {
     "qte": "1 petit pain (environ 60 g)",
     "kcal": 165,
     "prot": 5.5
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Quiche saumon-épinards (boulangerie)",
+    "qte": "1 part",
+    "kcal": 400,
+    "prot": 15
    }
   ]
  },
