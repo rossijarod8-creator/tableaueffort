@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "15/12/2026 18:55",
+ "maj": "15/12/2026 20:12",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -399,14 +399,14 @@ window.DATA = {
   },
   {
    "date": "2026-12-15",
-   "type": "Normal",
+   "type": "Actif",
    "mange": 817,
    "prot": 79.4,
    "base": 2250,
-   "sport": 0,
-   "depense": 2250,
-   "deficit": 1433,
-   "cible": 2100
+   "sport": 556,
+   "depense": 2806,
+   "deficit": 1989,
+   "cible": 2350
   }
  ],
  "repas": {
@@ -3735,6 +3735,50 @@ window.DATA = {
    "kcal": 546,
    "zone": 2,
    "note": "Group Workout dans Watopia · avec 10 autres personnes",
+   "records": []
+  },
+  {
+   "date": "2026-12-15",
+   "titre": "Zwift – Fine and Sandy in Makuri Islands",
+   "type": "endurance",
+   "km": 10.74,
+   "duree": "23:34",
+   "watts": 167,
+   "vitesse": 27.3,
+   "denivele": 80,
+   "kcal": 225,
+   "zone": 2,
+   "note": "Sortie de groupe, 1re de 3 enchaînées ce soir · avec 5 autres personnes",
+   "records": [
+    "Record personnel : Mech Isle Climb CW"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "titre": "Zwift – Grand Central Circuit in New York",
+   "type": "endurance",
+   "km": 7.14,
+   "duree": "19:16",
+   "watts": 166,
+   "vitesse": 22.3,
+   "denivele": 146,
+   "kcal": 183,
+   "zone": 2,
+   "note": "2e sortie de la soirée · avec 4 autres personnes · 30e activité Strava",
+   "records": []
+  },
+  {
+   "date": "2026-12-15",
+   "titre": "Zwift – Two Bridges Loop in Watopia",
+   "type": "endurance",
+   "km": 7.34,
+   "duree": "15:12",
+   "watts": 170,
+   "vitesse": 29.0,
+   "denivele": 80,
+   "kcal": 148,
+   "zone": 2,
+   "note": "3e sortie de la soirée · avec 3 autres personnes",
    "records": []
   }
  ],
