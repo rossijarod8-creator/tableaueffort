@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "15/12/2026 21:02",
+ "maj": "15/12/2026 21:54",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -400,12 +400,12 @@ window.DATA = {
   {
    "date": "2026-12-15",
    "type": "Actif",
-   "mange": 2057,
-   "prot": 159.4,
+   "mange": 2229,
+   "prot": 166.8,
    "base": 2250,
    "sport": 556,
    "depense": 2806,
-   "deficit": 749,
+   "deficit": 577,
    "cible": 2350
   }
  ],
@@ -3539,6 +3539,20 @@ window.DATA = {
     "qte": "environ 20 g",
     "kcal": 48,
     "prot": 1.1
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Lait demi-écrémé",
+    "qte": "200 ml",
+    "kcal": 92,
+    "prot": 6.4
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Chocolat en poudre (chocolat chaud)",
+    "qte": "2 cuillères (environ 20 g)",
+    "kcal": 80,
+    "prot": 1
    }
   ]
  },
