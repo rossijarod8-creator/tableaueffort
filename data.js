@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "15/12/2026 07:26",
+ "maj": "15/12/2026 18:55",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -400,12 +400,12 @@ window.DATA = {
   {
    "date": "2026-12-15",
    "type": "Normal",
-   "mange": 60,
-   "prot": 11,
+   "mange": 817,
+   "prot": 79.4,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 2190,
+   "deficit": 1433,
    "cible": 2100
   }
  ],
@@ -3437,6 +3437,34 @@ window.DATA = {
   "2026-12-15": [
    {
     "repas": "Matin",
+    "aliment": "Skyr",
+    "qte": "1 pot (100 g)",
+    "kcal": 60,
+    "prot": 11
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Poulet (cru)",
+    "qte": "200 g",
+    "kcal": 227,
+    "prot": 43.6
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Pâtes (crues)",
+    "qte": "100 g",
+    "kcal": 365,
+    "prot": 12
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Soupe",
+    "qte": "300 g",
+    "kcal": 105,
+    "prot": 1.8
+   },
+   {
+    "repas": "Midi",
     "aliment": "Skyr",
     "qte": "1 pot (100 g)",
     "kcal": 60,
