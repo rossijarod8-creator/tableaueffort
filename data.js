@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "16/12/2026 19:49",
+ "maj": "16/12/2026 21:15",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -411,12 +411,12 @@ window.DATA = {
   {
    "date": "2026-12-16",
    "type": "Actif",
-   "mange": 1500,
-   "prot": 61,
+   "mange": 2197,
+   "prot": 118.4,
    "base": 2250,
    "sport": 384,
    "depense": 2634,
-   "deficit": 1134,
+   "deficit": 437,
    "cible": 2350
   }
  ],
@@ -3594,6 +3594,27 @@ window.DATA = {
     "qte": "14 boules (environ 280 g, estimé sur photo)",
     "kcal": 480,
     "prot": 6
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Poulet (cru)",
+    "qte": "200 g",
+    "kcal": 227,
+    "prot": 43.6
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Pâtes (crues)",
+    "qte": "100 g",
+    "kcal": 365,
+    "prot": 12
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Soupe",
+    "qte": "300 g",
+    "kcal": 105,
+    "prot": 1.8
    }
   ]
  },
