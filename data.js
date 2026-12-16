@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "16/12/2026 12:32",
+ "maj": "16/12/2026 12:50",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -411,12 +411,12 @@ window.DATA = {
   {
    "date": "2026-12-16",
    "type": "Normal",
-   "mange": 1020,
-   "prot": 55,
+   "mange": 1500,
+   "prot": 61,
    "base": 2250,
    "sport": 0,
    "depense": 2250,
-   "deficit": 1230,
+   "deficit": 750,
    "cible": 2100
   }
  ],
@@ -3587,6 +3587,13 @@ window.DATA = {
     "qte": "environ 150 g (estimé sur photo)",
     "kcal": 110,
     "prot": 3
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Pommes noisettes (pommes de terre frites, restaurant)",
+    "qte": "14 boules (environ 280 g, estimé sur photo)",
+    "kcal": 480,
+    "prot": 6
    }
   ]
  },
