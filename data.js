@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "15/12/2026 22:33",
+ "maj": "16/12/2026 12:32",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -407,6 +407,17 @@ window.DATA = {
    "depense": 2806,
    "deficit": 617,
    "cible": 2350
+  },
+  {
+   "date": "2026-12-16",
+   "type": "Normal",
+   "mange": 1020,
+   "prot": 55,
+   "base": 2250,
+   "sport": 0,
+   "depense": 2250,
+   "deficit": 1230,
+   "cible": 2100
   }
  ],
  "repas": {
@@ -3553,6 +3564,29 @@ window.DATA = {
     "qte": "2 cuillères à café (environ 10 g)",
     "kcal": 40,
     "prot": 0.5
+   }
+  ],
+  "2026-12-16": [
+   {
+    "repas": "Midi",
+    "aliment": "Bavette de bœuf grillée, sauce aux échalotes (restaurant)",
+    "qte": "environ 180 g (estimé sur photo)",
+    "kcal": 360,
+    "prot": 46
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Frites (restaurant)",
+    "qte": "environ 200 g (estimé sur photo)",
+    "kcal": 550,
+    "prot": 6
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Haricots verts sautés (restaurant)",
+    "qte": "environ 150 g (estimé sur photo)",
+    "kcal": 110,
+    "prot": 3
    }
   ]
  },
