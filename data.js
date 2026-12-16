@@ -411,12 +411,12 @@ window.DATA = {
   {
    "date": "2026-12-16",
    "type": "Actif",
-   "mange": 2197,
-   "prot": 118.4,
+   "mange": 2317,
+   "prot": 140.4,
    "base": 2250,
    "sport": 384,
    "depense": 2634,
-   "deficit": 437,
+   "deficit": 317,
    "cible": 2350
   }
  ],
@@ -3615,6 +3615,13 @@ window.DATA = {
     "qte": "300 g",
     "kcal": 105,
     "prot": 1.8
+   },
+   {
+    "repas": "Soir",
+    "aliment": "Skyr",
+    "qte": "2 pots (200 g)",
+    "kcal": 120,
+    "prot": 22
    }
   ]
  },
