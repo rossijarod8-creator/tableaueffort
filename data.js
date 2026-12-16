@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "16/12/2026 12:50",
+ "maj": "16/12/2026 19:49",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -410,14 +410,14 @@ window.DATA = {
   },
   {
    "date": "2026-12-16",
-   "type": "Normal",
+   "type": "Actif",
    "mange": 1500,
    "prot": 61,
    "base": 2250,
-   "sport": 0,
-   "depense": 2250,
-   "deficit": 750,
-   "cible": 2100
+   "sport": 384,
+   "depense": 2634,
+   "deficit": 1134,
+   "cible": 2350
   }
  ],
  "repas": {
@@ -3905,6 +3905,38 @@ window.DATA = {
    "zone": 2,
    "note": "3e sortie de la soirée · avec 3 autres personnes",
    "records": []
+  },
+  {
+   "date": "2026-12-16",
+   "titre": "Zwift – The Epiloch in Scotland",
+   "type": "endurance",
+   "km": 8.31,
+   "duree": "16:41",
+   "watts": 163,
+   "vitesse": 29.9,
+   "denivele": 71,
+   "kcal": 155,
+   "zone": 2,
+   "note": "Sortie de groupe, 1re des 2 de ce soir · avec 2 autres personnes",
+   "records": [
+    "Record personnel : Corkscrew Castle Climb"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "titre": "Zwift – Croissant in France",
+   "type": "endurance",
+   "km": 12.49,
+   "duree": "24:18",
+   "watts": 165,
+   "vitesse": 30.8,
+   "denivele": 70,
+   "kcal": 229,
+   "zone": 2,
+   "note": "2e sortie de la soirée · avec 5 autres personnes",
+   "records": [
+    "Record personnel : Dos d'Âne Sprint"
+   ]
   }
  ],
  "recettes": [
