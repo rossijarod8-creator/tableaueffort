@@ -1,5 +1,5 @@
 window.DATA = {
- "maj": "16/12/2026 21:15",
+ "maj": "20/12/2026 13:41",
  "profil": {
   "nom": "Jarod",
   "ftp": 232,
@@ -418,6 +418,17 @@ window.DATA = {
    "depense": 2634,
    "deficit": 317,
    "cible": 2350
+  },
+  {
+   "date": "2026-12-20",
+   "type": "Normal",
+   "mange": 842,
+   "prot": 80.4,
+   "base": 2250,
+   "sport": 0,
+   "depense": 2250,
+   "deficit": 1408,
+   "cible": 2100
   }
  ],
  "repas": {
@@ -3618,6 +3629,43 @@ window.DATA = {
    },
    {
     "repas": "Soir",
+    "aliment": "Skyr",
+    "qte": "2 pots (200 g)",
+    "kcal": 120,
+    "prot": 22
+   }
+  ],
+  "2026-12-20": [
+   {
+    "repas": "Midi",
+    "aliment": "Soupe",
+    "qte": "300 g",
+    "kcal": 103,
+    "prot": 1.8
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Poivron",
+    "qte": "100 g",
+    "kcal": 27,
+    "prot": 1
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Pâtes (crues)",
+    "qte": "100 g",
+    "kcal": 365,
+    "prot": 12
+   },
+   {
+    "repas": "Midi",
+    "aliment": "Poulet (cru)",
+    "qte": "200 g",
+    "kcal": 227,
+    "prot": 43.6
+   },
+   {
+    "repas": "Midi",
     "aliment": "Skyr",
     "qte": "2 pots (200 g)",
     "kcal": 120,
